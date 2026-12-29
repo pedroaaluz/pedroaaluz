@@ -28,7 +28,7 @@
 
 ### 📫 Vamos nos conectar
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedro-luz-b69697190)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedro-luz-backend)
 [![Email](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pedroaluz137@gmail.com)
 [![Site](https://img.shields.io/badge/Site-B00D62?style=for-the-badge&logo=githubpages&logoColor=white)](https://pedroaaluz.github.io)
 
